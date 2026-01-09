@@ -7,10 +7,10 @@
     "model"
   ],
   "scripts": {
-    "dev:client": "npm --workspace client run dev",
-    "dev:server": "npm --workspace server run dev",
+    "dev:client": "node api.js && npm --workspace client run dev",
+    "dev:server": "node api.js && npm --workspace server run dev",
     "build:client": "npm --workspace client run build",
     "preview:client": "npm --workspace client run preview",
-    "start:server": "npm --workspace server run start"
+    "start:server": "node api.js && npm --workspace server run start"
   }
 }
